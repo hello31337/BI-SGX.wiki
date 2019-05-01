@@ -259,4 +259,6 @@ end
 
 ## Acknowledgement
 As mentioned at README.md, BI-SGX's interpreter grammar and specification is owe to following book:  
-ISBN978-4-7973-6881-9「明快入門 インタプリタ開発」
+ISBN978-4-7973-6881-9「明快入門 インタプリタ開発」  
+  
+BI-SGX interpreter's source code is mainly based on this book, and I manipulated to SGX-available and added various features for bioinformatic analysis.
