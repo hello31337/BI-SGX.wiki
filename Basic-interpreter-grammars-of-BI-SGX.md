@@ -258,5 +258,5 @@ end
 ```
 
 ## Acknowledgement
-As mentioned at README.md, BI-SGX's interpreter grammar and specification is owe to following book:
+As mentioned at README.md, BI-SGX's interpreter grammar and specification is owe to following book:  
 ISBN978-4-7973-6881-9「明快入門 インタプリタ開発」
