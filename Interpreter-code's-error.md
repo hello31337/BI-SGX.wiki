@@ -24,7 +24,17 @@ String literal in your code isn't closed by `"` properly.
 Close string literal with `"` like `"this is string"`.
 
 ## Illegal token is detected.
+### Cause
+Lexical analyzer failed to identify obtained token to any kind. Maybe some unsupported characters like multi-byte characters exist at your code.
+
+### Solution
+Remove multi-byte characters or any unsupported characters from your code.
 
 ## Illegal token kind.
+### Cause
+Most likely cause is incorrespondence of parenthesis like `var ary1[10)`, `func sbrtn1(a, b]`.
+
+### Solution
+Fix syntax error of your code.
 
 (TBD)
