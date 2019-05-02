@@ -1,8 +1,12 @@
 This wiki describes about specifications and grammars of BI-SGX's interpreter.
 
-## specifications
+## Specifications
 * Data format
 
-## grammars
+## Grammars
 * [Basic grammars](https://github.com/hello31337/BI-SGX/wiki/Basic-interpreter-grammars-of-BI-SGX)
 * Built-in functions
+
+## Error code
+* Interpreter code's error
+* SGX error codes (interpreter's core error)
