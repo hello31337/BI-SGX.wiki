@@ -8,5 +8,5 @@ This wiki describes about specifications and grammars of BI-SGX's interpreter.
 * Built-in functions
 
 ## Error code
-* Interpreter code's error
+* [Interpreter code's error](https://github.com/hello31337/BI-SGX/wiki/Interpreter-code's-error)
 * SGX error codes (interpreter's core error)
