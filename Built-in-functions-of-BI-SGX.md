@@ -85,7 +85,7 @@ println trc_dbl1 // "12.0" will be written to the result file.
 
 
 ## average
-Calculate average of secret with protected which is stored in DB. 
+Calculate average of secret in protected which is stored in DB. 
 
 ### arguments
 * `string`: Dataset name. Designate the name of dataset (which is stored in DB table: `BI-SGX`->`stored_data`).  
@@ -103,3 +103,20 @@ println "average of dataset0 is: ", avg
 
 
 ## edist
+Calculate edit distance between first string of designated dataset's secret and other designated dataset's secrets.
+BI-SGX uses bit-parallel method to calculate edit distance; And the code implementation is refer to [this code](https://gist.github.com/aflc/6482587). 
+*NOTE*: The feature to compute edit distance between researcher's own query string and dataset's secret will be implemented in near future.
+
+### arguments
+* `string`: Dataset name. Designate the name of dataset (which is stored in DB table: `BI-SGX`->`stored_data`).  
+
+### return value
+`double`: Average of edit distance.
+
+### example
+```
+var ed1
+
+ed1 = edist("dataset0")
+println "edit distance's average of dataset0 is: ", ed1
+```
