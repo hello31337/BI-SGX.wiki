@@ -6,8 +6,8 @@ Output some string or content of variable to result file (**NOT TO STDOUT**). Yo
 ### arguments
 You can combine following 2 types of arguments with `,`. 
 
-* `string`: String to output to result. Currently BI-SGX doesn't support string-type variable, so use this type by directly hard-coding to your code.
-* `double`: Variable name of double value.
+* `string`: `string` to output to result. Currently BI-SGX doesn't support string-type variable, so use this type by directly hard-coding to your code.
+* `double`: Variable name of `double` value.
 
 ### return value
 There is no return value with this function.
@@ -37,8 +37,8 @@ Output some string or content of variable to result file (**NOT TO STDOUT**). Di
 ### arguments
 You can combine following 2 types of arguments with `,`. 
 
-* `string`: String to output to result. Currently BI-SGX doesn't support string-type variable, so use this type by directly hard-coding to your code.
-* `double`: Variable name of double value.
+* `string`: `string` to output to result. Currently BI-SGX doesn't support string-type variable, so use this type by directly hard-coding to your code.
+* `double`: Variable name of `double` value.
 
 ### return value
 There is no return value with this function.
@@ -61,6 +61,26 @@ Date: 2019/05/05 Sun 02:31:40
 arg1 is: 9999
 
 ==============================================
+```
+
+
+## toint
+Truncate after the decimal point of designated double variable.
+
+### arguments
+* `double`: `double` variable to truncate after the decimal point.
+
+### return value
+* `double`: Truncation result.
+
+### example
+``` C
+var dbl1
+
+dbl1 = 12.34567
+trc_dbl1 = toint(dbl1)
+
+println trc_dbl1 // "12.0" will be written to the result file.
 ```
 
 
