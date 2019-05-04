@@ -14,6 +14,13 @@ a = 3.400
 println "Execution Complete." // some built-in functions allow to use string values for arguments.
 ```
 
+## Comment out
+Use `//` to comment out.
+
+``` C
+var testval //this is comment out test.
+```
+
 ## Variable declaration/Assignment
 ### local non-array variable
 #### Implicit
