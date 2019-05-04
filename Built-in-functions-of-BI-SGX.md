@@ -1,0 +1,85 @@
+As the name "BI-SGX" shows, BI-SGX provides a lot of utility built-in functions mainly for bioinformatic analysis.
+
+## print
+Output some string or content of variable to result file (**NOT TO STDOUT**). You have to use this function or `println` to get calculation result from ISV.
+
+### arguments
+You can combine following 2 types of arguments with `,`. 
+
+* `string`: String to output to result. Currently BI-SGX doesn't support string-type variable, so use this type by directly hard-coding to your code.
+* `double`: Variable name of double value.
+
+### return value
+There is no return value with this function.
+
+### example
+#### source code
+```
+var arg1
+
+arg1 = 9999
+print "arg1 is: ", arg1
+```
+
+#### result returned from ISV
+```
+==============================================
+--------------------------------------------
+Date: 2019/05/05 Sun 02:31:40
+--------------------------------------------
+arg1 is: 9999
+==============================================
+```
+
+## println
+Output some string or content of variable to result file (**NOT TO STDOUT**). Different from `print`, `println` inserts newline after output designated contexts. You have to use this function or `print` to get calculation result from ISV.
+
+### arguments
+You can combine following 2 types of arguments with `,`. 
+
+* `string`: String to output to result. Currently BI-SGX doesn't support string-type variable, so use this type by directly hard-coding to your code.
+* `double`: Variable name of double value.
+
+### return value
+There is no return value with this function.
+
+### example
+#### source code
+```
+var arg1
+
+arg1 = 9999
+println "arg1 is: ", arg1
+```
+
+#### result returned from ISV
+```
+==============================================
+--------------------------------------------
+Date: 2019/05/05 Sun 02:31:40
+--------------------------------------------
+arg1 is: 9999
+
+==============================================
+```
+
+
+## average
+Calculate average of secret with protected which is stored in DB. 
+
+### arguments
+* `string`: Dataset name. Designate the name of dataset (which is stored in DB table: `BI-SGX`->`stored_data`).  
+
+### return value
+`double`: Average value of designated dataset.
+
+### example
+```
+var avg
+
+avg = average("dataset0")
+println "average of dataset0 is: ", avg
+```
+
+
+## edist
