@@ -46,9 +46,8 @@ Fix syntax error of your code.
 `break` sentence is used at out of proper scope (`for` or `while`).
 
 ### Solution
-Put `break` sentence correctly.
+Put `break` sentence correctly.  
 <br>
-
 
 ## Illegal return sentence.
 ### Cause
