@@ -54,7 +54,52 @@ Put `break` sentence correctly.
 `return` sentence is used at out of `func` scope.
 
 ### Solution
-Put `break` sentence inside `func` scope.
+Put `break` sentence inside `func` scope.  
 <br>
+
+
+## Illegal description.
+### Cause
+Probably you put some sentences incorrectly with in the same line. For example, following code:
+``` ruby
+var a = 1000
+
+if if a == 1000
+    a = 2000
+end
+```
+has multiple `if` sentence incorrectly within the same line.
+
+### Solution
+Put the sentence correctly.  
+<br>
+
+
+## Main function cannot be called by user code.
+### Cause
+`main()` function calling is described at your code. `main()` function can be called only by BI-SGX interpreter internally.
+
+### Solution
+Do not call `main()` function in your code.  
+<br>
+
+
+## Implicit declaration is prohibited by option.
+### Cause
+You defined some variable implicitly, though you use `"var"` option.
+
+### Solution
+Define variable explicitly with `var` sentence like `var a, b`.  
+<br>
+
+
+## Unsupported option type.
+### Cause
+You designated unsupported option with `option` sentence. Currently only `var` option is supported.
+
+### Solution
+Remove unsupported option designation.  
+<br>
+
 
 (TBD)
