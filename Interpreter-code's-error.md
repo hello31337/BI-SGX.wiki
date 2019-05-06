@@ -38,5 +38,24 @@ Most likely cause is incorrespondence of parenthesis like `var ary1[10)`, `func 
 
 ### Solution
 Fix syntax error of your code.  
+<br>
+
+
+## Illegal break sentence.
+### Cause
+`break` sentence is used at out of proper scope (`for` or `while`).
+
+### Solution
+Put `break` sentence correctly.
+<br>
+
+
+## Illegal return sentence.
+### Cause
+`return` sentence is used at out of `func` scope.
+
+### Solution
+Put `break` sentence inside `func` scope.
+<br>
 
 (TBD)
