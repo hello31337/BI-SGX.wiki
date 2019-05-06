@@ -5,7 +5,7 @@ There are several error messages for each type of errors in user defined code.
 You wrote more than 255 characters per line.
 
 ### Solution
-Reduce the characters to 255 or less per line.
+Reduce the characters to 255 or less per line.  
   
 
 ## Input Program exceeded max line limit.
@@ -13,7 +13,7 @@ Reduce the characters to 255 or less per line.
 Your code exceeded 2000 lines (**at the time of ver1.0**).
 
 ### Solution
-Reduce the number of lines of your code.
+Reduce the number of lines of your code.  
   
 
 ## String literal is not properly closed by Double Quotation.
@@ -21,7 +21,7 @@ Reduce the number of lines of your code.
 String literal in your code isn't closed by `"` properly.
 
 ### Solution
-Close string literal with `"` like `"this is string"`.
+Close string literal with `"` like `"this is string"`.  
   
 
 ## Illegal token is detected.
@@ -29,7 +29,7 @@ Close string literal with `"` like `"this is string"`.
 Lexical analyzer failed to identify obtained token to any kind. Maybe some unsupported characters like multi-byte characters exist at your code.
 
 ### Solution
-Remove multi-byte characters or any unsupported characters from your code.
+Remove multi-byte characters or any unsupported characters from your code.  
   
 
 ## Illegal token kind.
@@ -37,6 +37,6 @@ Remove multi-byte characters or any unsupported characters from your code.
 Most likely cause is incorrespondence of parenthesis like `var ary1[10)`, `func sbrtn1(a, b]`.
 
 ### Solution
-Fix syntax error of your code.
+Fix syntax error of your code.  
 
 (TBD)
