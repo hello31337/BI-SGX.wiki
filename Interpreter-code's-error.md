@@ -102,4 +102,12 @@ Remove unsupported option designation.
 <br>
 
 
+## <something> is not an identifier.
+### Cause
+The name of declared variable by `var` is conflicted with reserved word or is numeral.
+
+### Solution
+Declare appropriate variable name.  
+<br>
+
 (TBD)
