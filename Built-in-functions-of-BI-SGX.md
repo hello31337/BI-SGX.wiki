@@ -120,3 +120,21 @@ var ed1
 ed1 = edist("dataset0")
 println "edit distance's average of dataset0 is: ", ed1
 ```
+
+
+## galign
+Execute global alignment between first string of designated dataset's secret and other designated dataset's secrets. BI-SGX uses Needleman-Wunsch algorithm for computing global alignment.
+
+### arguments
+* `string`: Dataset name. Designate the name of dataset (which is stored in DB table: `BI-SGX`->`stored_data`). Note that the dataset's format must be FASTA.
+
+### return value
+`double`: Maximum score from every global alignment computation.
+
+### example
+```
+var nw_res
+
+nw_res = galign("dataset0")
+println "Maximum score of NW is: ", nw_res
+```
