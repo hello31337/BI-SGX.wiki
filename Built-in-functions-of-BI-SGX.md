@@ -138,3 +138,34 @@ var nw_res
 nw_res = galign("dataset0")
 println "Maximum score of NW is: ", nw_res
 ```
+
+
+## inquiryDB
+Output the list of `dataname` and `datatype` pair in the table `stored_data` to the result file. 
+
+### arguments
+No arguments are needed. Parentheses for arguments isn’t needed too (i.e. `inquiryDB` is correct although `inquiryDB()` is incorrect).
+
+### return value
+There is no return value with this function.
+
+### example
+#### source code
+```
+println “TableName-DataType list: ”
+inquiryDB
+```
+
+#### result returned from ISV
+```
+==============================================
+--------------------------------------------
+Date: 2019/07/15 Sun 13:30:04
+--------------------------------------------
+TableName-DataType list: 
+dataset0 -> integer
+dataset1 -> genome
+dataset2 -> FASTA
+
+==============================================
+```
