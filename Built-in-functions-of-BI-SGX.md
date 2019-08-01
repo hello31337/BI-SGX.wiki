@@ -169,3 +169,23 @@ dataset2 -> FASTA
 
 ==============================================
 ```
+
+## rand
+Generate true random in integer between designated range. RDRAND instruction of Intel CPU is internally used for generating random numbers.
+
+### arguments
+* `int`: Minimum number for RNG. If you designated this argument with `double`, it will be automatically cast to `int`. Must be between `-2147483647` and `2147483647`.
+* `int`: Maximum number for RNG. If you designated this argument with `double`, it will be automatically cast to `int`. Must be between `-2147483647` and `2147483647`.
+
+If the first argument is larger than the second argument, they will be automatically exchanged.
+
+### return value
+`double`: Generated true random number in the range of minimum to maximum.
+
+### example
+```
+var rnd_res
+
+rnd_res = rand(-40000, 60000)
+println "Generated random number: ", rnd_res
+```
