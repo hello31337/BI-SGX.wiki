@@ -189,3 +189,24 @@ var rnd_res
 rnd_res = rand(-40000, 60000)
 println "Generated random number: ", rnd_res
 ```
+
+
+## searchAnnotation
+Search annotation whose reference ID (like `rsXXXXXXXXX`) is equal to the given argument from local database. You have to prepare database of VCF format data.
+
+### arguments
+`string`: Reference ID.
+
+### return value
+* `int`: Exit status. `0` means success, `-1` means error.  
+  
+Inquired annotation is written in output file.
+
+### example
+```
+status = searchAnnotation("rs1337534909")
+
+if status != 0
+   println "Error has occurred while searching annotation." 
+end
+```
