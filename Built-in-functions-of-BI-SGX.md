@@ -195,10 +195,12 @@ println "Generated random number: ", rnd_res
 Search annotation whose reference ID (like `rsXXXXXXXXX`) is equal to the given argument from local database. You have to prepare database of VCF format data.
 
 ### arguments
-`string`: Reference ID.
+* `string`: Reference ID.
+* `int`: Display mode. `0` or `1` can be used. `0` is for raw VCF format, `1` is for listed format.
+* `int`: Whether include information about diseases from Clinvar DB table.
 
 ### return value
-* `int`: Exit status. `0` means success, `-1` means error.  
+* `int`: Exit status. `0` means success, `-1` means error.
   
 Inquired annotation is written in output file.
 
