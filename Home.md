@@ -2,6 +2,7 @@ This wiki describes about specifications and grammars of BI-SGX's interpreter.
 
 ## Specifications
 * Data format
+* [Login contexts (`login.ini`)]()
 
 ## Grammars
 * [Basic grammars](https://github.com/hello31337/BI-SGX/wiki/Basic-interpreter-grammars-of-BI-SGX)
