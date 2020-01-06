@@ -21,5 +21,4 @@ If you login as researcher, you don't have to write additional options anymore. 
 * `VCF`: The data which are expressed in Variant Call Format (VCF). There are no size limit of file to upload if you select this option.
 
 <br>
-If you request to inquiry your data which you have already uploaded,  
-* 
+If you request to inquiry your data which you have already uploaded, write `inquiry` in Line 4. In this case, you can get list of dataset names which are automatically named in ascending order. When you'd like to download your data, write `download` in Line 4 and the name of dataset which you'd like to download in Line 5.
