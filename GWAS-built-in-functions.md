@@ -1,1 +1,1 @@
-Qliphoth provides built-in functions for GWAS under secret computation using VCF format data uploaded from data owner.
+Qliphoth provides built-in functions for GWAS using VCF format data uploaded from data owner.
