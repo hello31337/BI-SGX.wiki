@@ -8,7 +8,7 @@ This wiki describes about specifications and grammars of BI-SGX's interpreter.
 * [Basic grammars](https://github.com/hello31337/BI-SGX/wiki/Basic-interpreter-grammars-of-BI-SGX)
 * [Basic built-in functions](https://github.com/hello31337/BI-SGX/wiki/Built-in-functions-of-BI-SGX)
 * Arithmetic built-in functions
-* Bioinformatic built-in functions
+* GWAS built-in functions
 
 ## Error code
 * [Interpreter code's error](https://github.com/hello31337/BI-SGX/wiki/Interpreter-code's-error)
