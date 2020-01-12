@@ -9,10 +9,10 @@ Qliphoth provides built-in functions for GWAS using VCF format data uploaded fro
 * [PCA](#PCA)
 
 ## inquiryVCF
-Obtain list of filenames of available VCF files which match designated conditions (chromosome number, population and disease) by arguments. Note that conditions are arbitrarily registered by data owners when they upload their VCF files. The list is output to result message directly.
+Obtain list of filenames of available VCF files which match conditions (chromosome number, population and disease) designated by arguments. Note that conditions are arbitrarily registered by data owners when they upload their VCF files. The list is output to result message directly.
 
 ### arguments
-* `string`: Chromosome number.
+* `string`: Chromosome number. It should be 1 to 22 or X or Y.
 * `string`: Population. For more info, see [this website](https://www.internationalgenome.org/category/population/). 
 * `string`: Disease type.
 
@@ -55,7 +55,26 @@ end
 ```
 
 ## alleleFreq
+Calculate allele frequency of personal genotype data in uploaded VCF file which match with conditions designated by arguments.
 
+### arguments
+* `string`: Chromosome number. It should be 1 to 22 or X or Y.
+* `int`: Position. Note that it is NOT a reference ID. It is the integer of `POS` in VCF file, not the value of `ID`.
+* `string`: Population. For more info, see [this website](https://www.internationalgenome.org/category/population/). 
+* `string`: Disease type.
+
+### return value
+* `int`: Exit status. `0` means success, `-1` means error.
+  
+Obtained allele frequencies are written in output file for every major/minor alleles with the alleles themselves.
+
+### example
+```
+status = alleleFreq("21", 10417440, "JPT", "none")
+if status != 0
+   println "Error has occurred while calculation allele frequency." 
+end
+```
 
 ## fisherExactTest
 
