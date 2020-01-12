@@ -17,7 +17,7 @@ Obtain list of filenames of available VCF files which match conditions (chromoso
 * `string`: Disease type.
 
 If you pass empty string for argument, it means that you don't designate any condition in that context. For example, if you pass empty string `""` in the first argument, all of chromosome numbers will be regarded as the ones which should be searched.
-Inquired filename list is written in output file.
+Inquired filename list is directly output to result string.
 
 ### return value
 * `int`: Exit status. `0` means success, `-1` means error.
@@ -43,7 +43,7 @@ Search annotation whose reference ID (like `rsXXXXXXXXX`) is equal to the given 
 ### return value
 * `int`: Exit status. `0` means success, `-1` means error.
   
-Inquired annotation is written in output file.
+Inquired annotations are directly output to result string.
 
 ### example
 ```
@@ -67,22 +67,82 @@ Calculate allele frequency of personal genotype data in uploaded VCF file which 
 ### return value
 * `int`: Exit status. `0` means success, `-1` means error.
   
-Obtained allele frequencies are written in output file for every major/minor alleles with the alleles themselves.
+Obtained allele frequencies are directly output to result string. for every major/minor alleles with the alleles themselves.
 
 ### example
 ```
 status = alleleFreq("21", 10417440, "JPT", "none")
 if status != 0
-   println "Error has occurred while calculation allele frequency." 
+   println "Error has occurred while calculating allele frequency." 
 end
 ```
 <br><br>
 
 ## fisherExactTest
+Execute Fisher's exact test (FET) with personal genotype data in uploaded VCF file which match with conditions designated by arguments. Currently this function can execute FET for the difference of populations. p-values are directly output to result string.
+
+### arguments
+* `string`: Chromosome number. It should be 1 to 22 or X or Y.
+* `string`: Position(s). Note that it is NOT a reference ID. It is the integer of `POS` in VCF file, not the value of `ID`. If you require to FET for multiple positions, divide them by `;` like `"1000;2000;3000"`.
+* `string`: Two populations. The number of population MUST BE 2, therefore 1 population and 3 or more populations are not allowed currently. 
+* `string`: Disease type to filter.
+
+### return value
+* `int`: Exit status. `0` means success, `-1` means error.
+  
+Obtained p-values are directly output to result string.
+
+### example
+```
+status = fisherExactTest("21", "9411410;10417440", "JPT;CHB", "")
+if status != 0
+   println "Error has occurred while executing Fisher's exact test." 
+end
+```
 <br><br>
 
 ## logisticRegression
+Execute learning and prediction of logistic regression (LR) with personal genotype data in uploaded VCF file which match with conditions designated by arguments. Currently this function can execute LR for the difference of populations. This function executes LR learning for designated positions with all available VCF files firstly. Then this function executes prediction with learned machine for designated position and population. Prediction results are directly output to result string.
+
+### arguments
+* `string`: Chromosome number. It should be 1 to 22 or X or Y.
+* `string`: Position(s). Note that it is NOT a reference ID. It is the integer of `POS` in VCF file, not the value of `ID`. If you require to LR for multiple positions, divide them by `;` like `"1000;2000;3000"`.
+* `string`: Populations to predict with learned machine.  
+* `string`: Disease type to filter.
+
+### return value
+* `int`: Exit status. `0` means success, `-1` means error.
+  
+Obtained prediction results are directly output to result string.
+
+### example
+```
+status = logisticRegression("21", "9411410;10417440", "JPT", "")
+if status != 0
+   println "Error has occurred while executing logistic regression." 
+end
+```
 <br><br>
 
 ## PCA
+Execute principal component analysis (PCA) with personal genotype data in uploaded VCF file which match with conditions designated by arguments.
+### arguments
+* `string`: Chromosome number. It should be 1 to 22 or X or Y.
+* `string`: Position(s). Note that it is NOT a reference ID. It is the integer of `POS` in VCF file, not the value of `ID`. If you require to FET for multiple positions, divide them by `;` like `"1000;2000;3000"`.
+* `string`: Two populations. The number of population MUST BE 2, therefore 1 population and 3 or more populations are not allowed currently. 
+* `string`: Disease type to filter.
+
+### return value
+* `int`: Exit status. `0` means success, `-1` means error.
+  
+Obtained p-values are directly output to result string.
+
+### example
+```
+status = fisherExactTest("21", "9411410;10417440", "JPT;CHB", "")
+if status != 0
+   println "Error has occurred while executing Fisher's exact test." 
+end
+```
+
 <br><br>
