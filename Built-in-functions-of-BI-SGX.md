@@ -1,5 +1,15 @@
 As the name "BI-SGX" shows, BI-SGX provides a lot of utility built-in functions mainly for bioinformatic analysis.
 
+## Contents
+* [print](#print)
+* [println](#println)
+* [toint](#toint)
+* [average](#average)
+* [edist](#edist)
+* [galign](#galign)
+* [inquiryDB](#inquiryDB)
+* [rand](#rand)
+
 ## print
 Output some string or content of variable to result file (**NOT TO STDOUT**). You have to use this function or `println` to get calculation result from ISV.
 
@@ -30,6 +40,7 @@ Date: 2019/05/05 Sun 02:31:40
 arg1 is: 9999
 ==============================================
 ```
+<br><br>
 
 ## println
 Output some string or content of variable to result file (**NOT TO STDOUT**). Different from `print`, `println` inserts newline after output designated contexts. You have to use this function or `print` to get calculation result from ISV.
@@ -62,7 +73,7 @@ arg1 is: 9999
 
 ==============================================
 ```
-
+<br><br>
 
 ## toint
 Truncate after the decimal point of designated double variable.
@@ -82,7 +93,7 @@ trc_dbl1 = toint(dbl1)
 
 println trc_dbl1 // "12.0" will be written to the result file.
 ```
-
+<br><br>
 
 ## average
 Calculate average of secret in protected which is stored in DB. 
@@ -100,7 +111,7 @@ var avg
 avg = average("dataset0")
 println "average of dataset0 is: ", avg
 ```
-
+<br><br>
 
 ## edist
 Calculate edit distance between first string of designated dataset's secret and other designated dataset's secrets.
@@ -120,7 +131,7 @@ var ed1
 ed1 = edist("dataset0")
 println "edit distance's average of dataset0 is: ", ed1
 ```
-
+<br><br>
 
 ## galign
 Execute global alignment between first string of designated dataset's secret and other designated dataset's secrets. BI-SGX uses Needleman-Wunsch algorithm for computing global alignment.
@@ -138,7 +149,7 @@ var nw_res
 nw_res = galign("dataset0")
 println "Maximum score of NW is: ", nw_res
 ```
-
+<br><br>
 
 ## inquiryDB
 Output the list of `dataname` and `datatype` pair in the table `stored_data` to the result file. 
@@ -169,6 +180,7 @@ dataset2 -> FASTA
 
 ==============================================
 ```
+<br><br>
 
 ## rand
 Generate true random in integer between designated range. RDRAND instruction of Intel CPU is internally used for generating random numbers.
