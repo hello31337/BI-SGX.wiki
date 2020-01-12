@@ -1,6 +1,6 @@
 As the name "BI-SGX" shows, BI-SGX provides a lot of utility built-in functions mainly for bioinformatic analysis.
 
-## Contents
+## List of built-in functions
 * [print](#print)
 * [println](#println)
 * [toint](#toint)
