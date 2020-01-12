@@ -8,7 +8,7 @@ Calculate the value of first argument to the power of the value of second argume
 * `double`: Power value `y`.
 
 ### return value
-`double`: Exponent value `x^y`; which `^` means exponentiation operation here.
+`double`: Power value `x^y`; which `^` means exponentiation operation here.
 
 ### example
 ```
@@ -20,4 +20,110 @@ println "x^y = ", ret // 1024 will be output
 ```
 <br><br>
 
-## Sin
+## sin
+Calculate sine value of argument.
+
+### arguments
+`double`: Radian value `x`.
+
+### return value
+`double`: Sine value of `x`.
+
+### example
+```
+x = 0.5
+
+ret = sin(x)
+println "sin(x)=", ret
+```
+<br><br>
+
+## cos
+Calculate cosine value of argument.
+
+### arguments
+`double`: Radian value `x`.
+
+### return value
+`double`: Cosine value of `x`.
+
+### example
+```
+x = 0.5
+
+ret = cos(x)
+println "cos(x)=", ret
+```
+<br><br>
+
+## tan
+Calculate tangent value of argument.
+
+### arguments
+`double`: Radian value `x`.
+
+### return value
+`double`: Tangent value of `x`.
+
+### example
+```
+x = 0.5
+
+ret = tan(x)
+println "tan(x)=", ret
+```
+<br><br>
+
+## log
+Calculate natural logarithm of argument.
+
+### arguments
+`double`: Antilogarithm `x`.
+
+### return value
+`double`: Natural logarithm of `x`.
+
+### example
+```
+x = 10
+
+ret = log(x)
+println "log_e(x)=", ret
+```
+<br><br>
+
+## log10
+Calculate base-10 logarithm of argument.
+
+### arguments
+`double`: Antilogarithm `x`.
+
+### return value
+`double`: Base-10 logarithm of `x`.
+
+### example
+```
+x = 10
+
+ret = log10(x)
+println "log_10(x)=", ret
+```
+<br><br>
+
+## exp
+Calculate the power, whose base is Napier's constant and exponent is passed argument.
+
+### arguments
+`double`: Exponent `x`.
+
+### return value
+`double`: Power value `e^x`, where `e` means Napier's constant.
+
+### example
+```
+x = 10
+
+ret = exp(x)
+println "exp(x)=", ret
+```
+<br><br>
