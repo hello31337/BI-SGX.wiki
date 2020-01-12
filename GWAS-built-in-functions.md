@@ -126,23 +126,22 @@ end
 
 ## PCA
 Execute principal component analysis (PCA) with personal genotype data in uploaded VCF file which match with conditions designated by arguments.
+
 ### arguments
 * `string`: Chromosome number. It should be 1 to 22 or X or Y.
-* `string`: Position(s). Note that it is NOT a reference ID. It is the integer of `POS` in VCF file, not the value of `ID`. If you require to FET for multiple positions, divide them by `;` like `"1000;2000;3000"`.
-* `string`: Two populations. The number of population MUST BE 2, therefore 1 population and 3 or more populations are not allowed currently. 
+* `string`: Position(s). Note that it is NOT a reference ID. It is the integer of `POS` in VCF file, not the value of `ID`. If you require to PCA for multiple positions, divide them by `;` like `"1000;2000;3000"`.
+* `string`: Population.
 * `string`: Disease type to filter.
 
 ### return value
 * `int`: Exit status. `0` means success, `-1` means error.
   
-Obtained p-values are directly output to result string.
+Results of PCA are directly output to result string.
 
 ### example
 ```
-status = fisherExactTest("21", "9411410;10417440", "JPT;CHB", "")
+status = PCA("21", "9411410;10417440", "JPT", "")
 if status != 0
-   println "Error has occurred while executing Fisher's exact test." 
+   println "Error has occurred while executing PCA." 
 end
 ```
-
-<br><br>
