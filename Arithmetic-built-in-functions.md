@@ -127,3 +127,114 @@ ret = exp(x)
 println "exp(x)=", ret
 ```
 <br><br>
+
+## sqrt
+Calculate square root of argument.
+
+### arguments
+`double`: The value `x` to get square root.
+
+### return value
+`double`: square root of `x`.
+
+### example
+```
+x = 100
+
+ret = sqrt(x)
+println "sqrt(x)=", ret
+```
+<br><br>
+
+## cbrt
+Calculate cube root of argument.
+
+### arguments
+`double`: The value `x` to get cube root.
+
+### return value
+`double`: cube root of `x`.
+
+### example
+```
+x = 1000
+
+ret = cbrt(x)
+println "cbrt(x)=", ret
+```
+<br><br>
+
+## absl
+Calculate absolute value of argument.
+
+### arguments
+`double`: The value `x` to get absolute value.
+
+### return value
+`double`: Absolute value `|x|`.
+
+### example
+```
+x = -10
+
+ret = absl(x)
+println "absl(x)=", ret
+```
+<br><br>
+
+
+## ceil
+Calculate result of ceiling function for passed argument.
+
+### arguments
+`double`: The value `x` to pass to ceiling function.
+
+### return value
+`double`: The result of ceiling function `x`.
+
+### example
+```
+x = 10.5
+
+ret = ceil(x)
+println "ceil(x)=", ret // 10 will be output
+```
+<br><br>
+
+
+## floor
+Calculate result of floor function for passed argument.
+
+### arguments
+`double`: The value `x` to pass to floor function.
+
+### return value
+`double`: The result of floor function `x`.
+
+### example
+```
+x = 10.5
+
+ret = floor(x)
+println "floor(x)=", ret // 11 will be output
+```
+<br><br>
+
+
+## round
+Round double value to integer.
+
+### arguments
+`double`: The value `x` to pass to ceiling function.
+
+### return value
+`double`: The result of ceiling function `x`.
+
+### example
+```
+x = 10.5
+
+ret = ceil(x)
+println "ceil(x)=", ret // 10 will be output
+```
+<br><br>
