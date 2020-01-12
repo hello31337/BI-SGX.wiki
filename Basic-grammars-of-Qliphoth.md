@@ -4,6 +4,7 @@ You can use SGX features without SGXSDK's very heavy burdens, if you use BI-SGX 
 ## Contents
 * [Data type](#Data-type)
 * [Comment out](#Comment-out)
+* [Variable declaration/Assignment](#Variable-declaration/Assignment)
   * [local non-array variable](#local-non-array-variable)
   * [global non-array variable](#global-non-array-variable)
   * [array variable](#array-variable)
