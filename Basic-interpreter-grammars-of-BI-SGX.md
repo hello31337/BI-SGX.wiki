@@ -1,5 +1,26 @@
-The grammar of BI-SGX's interpreter is somewhat resemble to Ruby, Python, or Basic.
-You can use SGX features without SGXSDK's very heavy burdens, if you use BI-SGX.
+The grammar of Qliphoth language is somewhat resemble to Ruby, Python, or Basic.
+You can use SGX features without SGXSDK's very heavy burdens, if you use BI-SGX and Qliphoth.
+
+## Contents
+* [Data type](#Data-type)
+* [Comment out](#Comment-out)
+  * [local non-array variable](#local-non-array-variable)
+  * [global non-array variable](#global-non-array-variable)
+  * [array variable](#array-variable)
+  * [Force explicit declaration](#Force-explicit-declaration)
+* [User-defined functions](#User-defined-functions)
+* [Operators](#Operators)
+  * [unary operators](#unary-operators)
+  * [binary operators](#binary-operators)
+* [Assignment](#Assignment)
+* ["if" sentence](#"if"-sentence)
+* ["while" sentence](#"while"-sentence)
+* ["for" sentence](#"for"-sentence)
+* ["break" sentence](#"break"-sentence)
+* ["return" sentence](#"return"-sentence)
+* ["exit" sentence](#"exit"-sentence)
+* [main function](#main-function)
+* [Basic code example](#Basic-code-example)
 
 ## Data type
 Currently, you only can use decimal `double` value for user-defined local/global variables.
