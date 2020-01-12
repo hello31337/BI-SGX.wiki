@@ -53,6 +53,7 @@ if status != 0
    println "Error has occurred while searching annotation." 
 end
 ```
+<br><br>
 
 ## alleleFreq
 Calculate allele frequency of personal genotype data in uploaded VCF file which match with conditions designated by arguments.
