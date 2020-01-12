@@ -1,5 +1,18 @@
 Qliphoth provides built-in functions for various arithmetic processing.
 
+## List of arithmetic built-in functions
+* [pow](#pow)
+* [sin](#sin)
+* [cos](#cos)
+* [tan](#tan)
+* [log](#log)
+* [log10](#log10)
+* [exp](#exp)
+* [absl](#absl)
+* [ceil](#ceil)
+* [floor](#floor)
+* [round](#round)
+
 ## pow
 Calculate the value of first argument to the power of the value of second argument.
 
@@ -203,7 +216,7 @@ println "ceil(x)=", ret // 10 will be output
 
 
 ## floor
-Calculate result of floor function for passed argument.
+Calculate result of floor function for passed argument. Currently, the effect and the output of this function is completely equal to `toint`. Probably `toint` will be deprecated in the future. 
 
 ### arguments
 `double`: The value `x` to pass to floor function.
@@ -225,16 +238,20 @@ println "floor(x)=", ret // 11 will be output
 Round double value to integer.
 
 ### arguments
-`double`: The value `x` to pass to ceiling function.
+`double`: The value `x` to round.
 
 ### return value
-`double`: The result of ceiling function `x`.
+`double`: Rounded value of `x`.
 
 ### example
 ```
-x = 10.5
+a = 10.1
+b = 10.9
 
-ret = ceil(x)
-println "ceil(x)=", ret // 10 will be output
+ret1 = round(x)
+ret2 = round(y)
+
+println "round(a)=", ret1 // 10 will be output
+println "round(b)=", ret2 // 11 will be output
 ```
 <br><br>
