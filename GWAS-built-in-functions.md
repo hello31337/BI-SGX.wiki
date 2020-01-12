@@ -75,11 +75,13 @@ if status != 0
    println "Error has occurred while calculation allele frequency." 
 end
 ```
+<br><br>
 
 ## fisherExactTest
-
+<br><br>
 
 ## logisticRegression
-
+<br><br>
 
 ## PCA
+<br><br>
